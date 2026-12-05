@@ -8,12 +8,12 @@ Powered by **Monipix** Remote MCP (`https://image-upscaler.plugins.monipix.com/m
 
 ### Gemini CLI
 ```bash
-gemini extensions install https://github.com/arkyu2077/monipix-image-upscaler-skill
+gemini extensions install https://github.com/monipix/ai-image-upscaler-skill
 ```
 
 ### Google Antigravity
 ```bash
-agy plugin install https://github.com/arkyu2077/monipix-image-upscaler-skill
+agy plugin install https://github.com/monipix/ai-image-upscaler-skill
 ```
 
 ### Direct Remote MCP (Any MCP Client)

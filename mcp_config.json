@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "monipix-image-upscaler": {
+    "api": {
       "serverUrl": "https://image-upscaler.plugins.monipix.com/mcp"
     }
   }
