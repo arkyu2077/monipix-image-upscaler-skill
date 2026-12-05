@@ -1,0 +1,18 @@
+{
+  "name": "monipix-image-upscaler",
+  "displayName": "Monipix AI Image Upscaler",
+  "version": "1.0.0",
+  "description": "Upscale photos and graphics to 2K, 4K, 8K, and 16K with pixel-preserving super-resolution on Monipix.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/tools/image-upscaler",
+  "repository": "https://github.com/arkyu2077/monipix-image-upscaler-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Upscale this blurry product or portrait photo 4x to crisp 4K without altering faces or label text",
+    "Quote a 16x print-ready super-resolution upscale for this image without starting yet",
+    "Open Monipix Image Upscaler Studio to view my credits and recent upscales"
+  ]
+}
