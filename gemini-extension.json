@@ -1,0 +1,12 @@
+{
+  "name": "monipix-image-upscaler",
+  "version": "1.0.0",
+  "description": "Upscale photos and graphics to 2K, 4K, 8K, and 16K with pixel-preserving super-resolution on Monipix.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "monipix-image-upscaler": {
+      "httpUrl": "https://image-upscaler.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}
